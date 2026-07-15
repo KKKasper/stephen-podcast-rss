@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
   xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
@@ -12,7 +12,7 @@
     <itunes:author>Stephen 刘亮</itunes:author>
     <itunes:owner>
       <itunes:name>Stephen 刘亮</itunes:name>
-      <itunes:email>CHANGE_ME_OWNER_EMAIL@example.com</itunes:email>
+      <itunes:email>stephen@neecedu.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/ai-realism/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
@@ -76,3 +76,4 @@
     </item>
   </channel>
 </rss>
+

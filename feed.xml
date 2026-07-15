@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>刘亮 Stephen 滴灌智能</title>
+    <link>https://kkkasper.github.io/stephen-podcast-rss/</link>
+    <language>zh-cn</language>
+    <copyright>Copyright 2026 Stephen 刘亮</copyright>
+    <description>这里记录 Stephen 刘亮关于 AI、商业、工作流、生活系统和现实判断的真实观点切片。节目不追求标准答案，更关注一个人如何在复杂环境里保留判断、验证想法，并把思考逐步沉淀成可以复盘的资产。本节目为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+    <itunes:summary>这里记录 Stephen 刘亮关于 AI、商业、工作流、生活系统和现实判断的真实观点切片。节目不追求标准答案，更关注一个人如何在复杂环境里保留判断、验证想法，并把思考逐步沉淀成可以复盘的资产。本节目为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+    <itunes:author>Stephen 刘亮</itunes:author>
+    <itunes:owner>
+      <itunes:name>Stephen 刘亮</itunes:name>
+      <itunes:email>stephen@neecedu.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/cover.jpg" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology" />
+    <item>
+      <title>【AI 现实主义】只有 idea 不是资产，AI 要帮你列出能沉淀的东西</title>
+      <description>一个想法本身还不是资产。真正能留下来的，是专利、数据、产品设计、网站、样品、流程和短期可执行清单。这一集讨论的是：AI 不只是帮人想点子，更应该帮助我们把模糊想法拆成可以执行、可以验证、可以沉淀的事项。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>一个想法本身还不是资产。真正能留下来的，是专利、数据、产品设计、网站、样品、流程和短期可执行清单。这一集讨论的是：AI 不只是帮人想点子，更应该帮助我们把模糊想法拆成可以执行、可以验证、可以沉淀的事项。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:duration>00:03:59</itunes:duration>
+      <pubDate>Wed, 15 Jul 2026 10:00:00 +0800</pubDate>
+      <guid isPermaLink="false">stephen-main-ai-realism-idea-is-not-asset</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-realism/idea-is-not-asset.mp3" length="3818540" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【AI 现实主义】AI 只能吸公开数据，真正的判断来自最后一公里</title>
+      <description>AI 很强，但它依赖的主要还是公开数据。真正困难的部分，往往藏在未公开的信息、实物细节、工艺判断和现场验证里。这一集讨论 AI 的边界：公开数据可以被快速处理，但现实世界里的很多判断，仍然需要人去看产品、理解场景、推导过程，并承担不完全确定时的取舍。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>AI 很强，但它依赖的主要还是公开数据。真正困难的部分，往往藏在未公开的信息、实物细节、工艺判断和现场验证里。这一集讨论 AI 的边界：公开数据可以被快速处理，但现实世界里的很多判断，仍然需要人去看产品、理解场景、推导过程，并承担不完全确定时的取舍。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:duration>00:04:10</itunes:duration>
+      <pubDate>Wed, 15 Jul 2026 10:00:00 +0800</pubDate>
+      <guid isPermaLink="false">stephen-main-ai-realism-public-data-last-mile</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-realism/public-data-last-mile.mp3" length="4007468" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【AI 现实主义】AI 可以放大处理量，但不能替你承担判断</title>
+      <description>AI 能帮人处理更多材料，生成更多版本，梳理更多信息。但越是复杂的问题，越不能把判断完全交给 AI。这一集讨论一个很现实的工作方法：先用语音表达想法，再让 AI 整理成文字；但整理之后，人必须逐条读、逐条改、逐条判断边界。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>AI 能帮人处理更多材料，生成更多版本，梳理更多信息。但越是复杂的问题，越不能把判断完全交给 AI。这一集讨论一个很现实的工作方法：先用语音表达想法，再让 AI 整理成文字；但整理之后，人必须逐条读、逐条改、逐条判断边界。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:duration>00:04:43</itunes:duration>
+      <pubDate>Wed, 15 Jul 2026 10:00:00 +0800</pubDate>
+      <guid isPermaLink="false">stephen-main-ai-realism-judgment-not-outsourced</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-realism/judgment-not-outsourced.mp3" length="4524332" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【AI 现实主义】AI 不该只进工作流，还应该进生活的细分场景</title>
+      <description>很多人把 AI 只放进工作里，但真正有想象力的地方，可能在生活的细分场景。这一集从零售、穿搭、家庭物品管理、补货、说明书理解等细节切入，讨论 AI 如何进入更具体的日常场景。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>很多人把 AI 只放进工作里，但真正有想象力的地方，可能在生活的细分场景。这一集从零售、穿搭、家庭物品管理、补货、说明书理解等细节切入，讨论 AI 如何进入更具体的日常场景。
+
+系列：AI 现实主义
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:duration>00:05:49</itunes:duration>
+      <pubDate>Wed, 15 Jul 2026 10:00:00 +0800</pubDate>
+      <guid isPermaLink="false">stephen-main-ai-realism-ai-life-scenes</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-realism/ai-life-scenes.mp3" length="5588012" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
