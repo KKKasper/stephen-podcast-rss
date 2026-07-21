@@ -1,7 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"
-  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>刘亮 Stephen 滴灌智能</title>
     <link>https://kkkasper.github.io/stephen-podcast-rss/</link>
@@ -18,6 +16,209 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
+    <item>
+      <title>【AI 与工作流】别只积累经历，要留下可验证的东西</title>
+      <description>履历和经验能说明你做过什么，却未必能证明你真正创造了什么。AI 降低了做出粗糙原型的门槛，关键是把逻辑和产出留下来。
+
+主线：AI 与工作流
+标签：AI、工作流、真实产出
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>履历和经验能说明你做过什么，却未必能证明你真正创造了什么。AI 降低了做出粗糙原型的门槛，关键是把逻辑和产出留下来。
+
+主线：AI 与工作流
+标签：AI、工作流、真实产出
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:01</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/sys-001.jpg" />
+      <category>AI 与工作流</category>
+      <category>AI</category>
+      <category>工作流</category>
+      <category>真实产出</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 21 Jul 2026 15:40:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-sys-001</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-workflow/sys-001.mp3" length="1300141" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【商业与组织判断】别让数据变成摆设：只看能指向动作的指标</title>
+      <description>真正有价值的数据，不是越多越好，而是能让团队一眼看到问题、触发动作、减少无效讨论。Stephen 从一次工作流复盘中，拆解了指标、预警和决策之间该如何连接。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>真正有价值的数据，不是越多越好，而是能让团队一眼看到问题、触发动作、减少无效讨论。Stephen 从一次工作流复盘中，拆解了指标、预警和决策之间该如何连接。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:01</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/ops-011.jpg" />
+      <category>商业与组织判断</category>
+      <category>商业</category>
+      <category>组织</category>
+      <category>指标</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 21 Jul 2026 15:40:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-ops-011</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-011.mp3" length="2227799" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【教育与服务设计】标签不是价值，交付才是</title>
+      <description>很多服务把精力花在换名称、堆标签和包装卖点上。Stephen 的判断是：文案首先要抓住人，但真正决定价值的，是用户付费后能不能被交付好。
+
+主线：教育与服务设计
+标签：服务设计、交付、产品
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>很多服务把精力花在换名称、堆标签和包装卖点上。Stephen 的判断是：文案首先要抓住人，但真正决定价值的，是用户付费后能不能被交付好。
+
+主线：教育与服务设计
+标签：服务设计、交付、产品
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:52</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/svc-001.jpg" />
+      <category>教育与服务设计</category>
+      <category>服务设计</category>
+      <category>交付</category>
+      <category>产品</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 21 Jul 2026 15:40:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-svc-001</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/education-service/svc-001.mp3" length="1160126" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【经济与市场观察】经济学不是公式，是资源如何流动</title>
+      <description>当数学、物理或计算机成为解决问题的工具时，经济学提供的是另一层视角：看资源、规则与不同系统怎样彼此作用。
+
+主线：经济与市场观察
+标签：经济、市场、资源流动
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>当数学、物理或计算机成为解决问题的工具时，经济学提供的是另一层视角：看资源、规则与不同系统怎样彼此作用。
+
+主线：经济与市场观察
+标签：经济、市场、资源流动
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:12</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/econ-001.jpg" />
+      <category>经济与市场观察</category>
+      <category>经济</category>
+      <category>市场</category>
+      <category>资源流动</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 21 Jul 2026 15:40:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-econ-001</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/economy-market/econ-001.mp3" length="1590956" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【认知与长期积累】别在平面上思考：判断力的高空视角</title>
+      <description>公式、价格和局部涨跌都只是平面信息。真正拉开判断差距的，是能否看见产业、时间与系统之间的连接。
+
+主线：认知与长期积累
+标签：认知、长期主义、判断
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>公式、价格和局部涨跌都只是平面信息。真正拉开判断差距的，是能否看见产业、时间与系统之间的连接。
+
+主线：认知与长期积累
+标签：认知、长期主义、判断
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:27</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/biz-001.jpg" />
+      <category>认知与长期积累</category>
+      <category>认知</category>
+      <category>长期主义</category>
+      <category>判断</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 21 Jul 2026 15:40:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-biz-001</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/biz-001.mp3" length="2866514" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【公开表达与内容创作】前期没人听，也值得开始</title>
+      <description>内容刚开始没有反响，不等于它没有价值。先把东西做出来、看市场怎么回应；即使前期没人听，持续输出也会逐渐成为组织的名片和长期资产。
+
+主线：公开表达与内容创作
+标签：内容创作、公开表达、信任
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>内容刚开始没有反响，不等于它没有价值。先把东西做出来、看市场怎么回应；即使前期没人听，持续输出也会逐渐成为组织的名片和长期资产。
+
+主线：公开表达与内容创作
+标签：内容创作、公开表达、信任
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:06</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/biz-002.jpg" />
+      <category>公开表达与内容创作</category>
+      <category>内容创作</category>
+      <category>公开表达</category>
+      <category>信任</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 21 Jul 2026 15:40:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-biz-002</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/public-expression/biz-002.mp3" length="1323102" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>【公开表达与内容创作】别急着立人设，先把真实输出放到阳光下</title>
+      <description>公开表达不是为了包装成某种人设，而是为了让观点、作品和做事方式经得起反馈。真正能留下来的，是持续真实的输出，而不是标签。
+
+主线：公开表达与内容创作
+标签：内容创作、公开表达、真实输出
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>公开表达不是为了包装成某种人设，而是为了让观点、作品和做事方式经得起反馈。真正能留下来的，是持续真实的输出，而不是标签。
+
+主线：公开表达与内容创作
+标签：内容创作、公开表达、真实输出
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:05</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/idea-002.jpg" />
+      <category>公开表达与内容创作</category>
+      <category>内容创作</category>
+      <category>公开表达</category>
+      <category>真实输出</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 21 Jul 2026 15:40:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-idea-002</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/public-expression/idea-002.mp3" length="1395862" type="audio/mpeg" />
+    </item>
     <item>
       <title>【AI 现实主义】只有 idea 不是资产，AI 要帮你列出能沉淀的东西</title>
       <description>一个想法本身还不是资产。真正能留下来的，是专利、数据、产品设计、网站、样品、流程和短期可执行清单。这一集讨论的是：AI 不只是帮人想点子，更应该帮助我们把模糊想法拆成可以执行、可以验证、可以沉淀的事项。
@@ -98,5 +299,6 @@
       <guid isPermaLink="false">stephen-main-ai-realism-ai-life-scenes</guid>
       <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-realism/ai-life-scenes.mp3" length="5588012" type="audio/mpeg" />
     </item>
+    <lastBuildDate>Tue, 21 Jul 2026 15:40:42 +0000</lastBuildDate>
   </channel>
 </rss>
