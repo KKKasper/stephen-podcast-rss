@@ -1,99 +1,21 @@
 {
-  "generated_at": "2026-07-21T15:40:42.788326+00:00",
+  "generated_at": "2026-07-23T17:14:31.942763+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "SYS-001",
-      "title": "别只积累经历，要留下可验证的东西",
-      "series": "AI 与工作流",
-      "duration": "00:01:01",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-workflow/sys-001.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/sys-001.jpg",
-      "guid": "stephen-main-sys-001"
-    },
-    {
-      "episode_id": "OPS-011",
-      "title": "别让数据变成摆设：只看能指向动作的指标",
-      "series": "商业与组织判断",
-      "duration": "00:02:01",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-011.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/ops-011.jpg",
-      "guid": "stephen-main-ops-011"
-    },
-    {
-      "episode_id": "SVC-001",
-      "title": "标签不是价值，交付才是",
-      "series": "教育与服务设计",
-      "duration": "00:00:52",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/education-service/svc-001.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/svc-001.jpg",
-      "guid": "stephen-main-svc-001"
-    },
-    {
-      "episode_id": "ECON-001",
-      "title": "经济学不是公式，是资源如何流动",
-      "series": "经济与市场观察",
-      "duration": "00:01:12",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/economy-market/econ-001.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/econ-001.jpg",
-      "guid": "stephen-main-econ-001"
-    },
-    {
-      "episode_id": "BIZ-001",
-      "title": "别在平面上思考：判断力的高空视角",
+      "episode_id": "IDEA-003",
+      "title": "别把人生推迟到退休：也别只培养工作的自己",
       "series": "认知与长期积累",
-      "duration": "00:02:27",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/biz-001.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/biz-001.jpg",
-      "guid": "stephen-main-biz-001"
-    },
-    {
-      "episode_id": "BIZ-002",
-      "title": "前期没人听，也值得开始",
-      "series": "公开表达与内容创作",
-      "duration": "00:01:06",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/public-expression/biz-002.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/biz-002.jpg",
-      "guid": "stephen-main-biz-002"
-    },
-    {
-      "episode_id": "IDEA-002",
-      "title": "别急着立人设，先把真实输出放到阳光下",
-      "series": "公开表达与内容创作",
-      "duration": "00:01:05",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/public-expression/idea-002.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-002.jpg",
-      "guid": "stephen-main-idea-002"
+      "duration": "00:01:23",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-003.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-003.jpg",
+      "guid": "stephen-main-idea-003"
     }
   ],
   "series": {
-    "SYS-001": {
-      "name": "AI 与工作流",
-      "slug": "ai-workflow"
-    },
-    "OPS-011": {
-      "name": "商业与组织判断",
-      "slug": "business-organization"
-    },
-    "SVC-001": {
-      "name": "教育与服务设计",
-      "slug": "education-service"
-    },
-    "ECON-001": {
-      "name": "经济与市场观察",
-      "slug": "economy-market"
-    },
-    "BIZ-001": {
+    "IDEA-003": {
       "name": "认知与长期积累",
       "slug": "cognition-longterm"
-    },
-    "BIZ-002": {
-      "name": "公开表达与内容创作",
-      "slug": "public-expression"
-    },
-    "IDEA-002": {
-      "name": "公开表达与内容创作",
-      "slug": "public-expression"
     }
   }
 }
