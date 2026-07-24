@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-07-23T17:14:31.942763+00:00",
+  "generated_at": "2026-07-24T02:59:04.084067+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "IDEA-003",
-      "title": "别把人生推迟到退休：也别只培养工作的自己",
+      "episode_id": "IDEA-004",
+      "title": "为什么会有口音？语言也是肌肉记忆",
       "series": "认知与长期积累",
-      "duration": "00:01:23",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-003.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-003.jpg",
-      "guid": "stephen-main-idea-003"
+      "duration": "00:01:18",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-004.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-004.jpg",
+      "guid": "stephen-main-idea-004"
     }
   ],
   "series": {
-    "IDEA-003": {
+    "IDEA-004": {
       "name": "认知与长期积累",
       "slug": "cognition-longterm"
     }
