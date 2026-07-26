@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-07-24T02:59:04.084067+00:00",
+  "generated_at": "2026-07-26T02:55:06.136870+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "IDEA-004",
-      "title": "为什么会有口音？语言也是肌肉记忆",
-      "series": "认知与长期积累",
-      "duration": "00:01:18",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-004.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-004.jpg",
-      "guid": "stephen-main-idea-004"
+      "episode_id": "ECON-002",
+      "title": "市场为什么难预测：新闻像不断踢来的外力",
+      "series": "经济与市场观察",
+      "duration": "00:01:17",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/economy-market/econ-002.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/econ-002.jpg",
+      "guid": "stephen-main-econ-002"
     }
   ],
   "series": {
-    "IDEA-004": {
-      "name": "认知与长期积累",
-      "slug": "cognition-longterm"
+    "ECON-002": {
+      "name": "经济与市场观察",
+      "slug": "economy-market"
     }
   }
 }

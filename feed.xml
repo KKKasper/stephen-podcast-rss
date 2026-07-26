@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Fri, 24 Jul 2026 02:59:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 26 Jul 2026 02:55:06 +0000</lastBuildDate>
+    <item>
+      <title>【经济与市场观察】市场为什么难预测：新闻像不断踢来的外力</title>
+      <description>Stephen 从“每天的新闻都是短期外力”切入，用足球和动力学类比解释：市场会持续受到新事件影响，原本的路径与模型也会随之改变。
+
+主线：经济与市场观察
+标签：经济、市场、资源流动
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>Stephen 从“每天的新闻都是短期外力”切入，用足球和动力学类比解释：市场会持续受到新事件影响，原本的路径与模型也会随之改变。
+
+主线：经济与市场观察
+标签：经济、市场、资源流动
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:17</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/econ-002.jpg" />
+      <category>经济与市场观察</category>
+      <category>经济</category>
+      <category>市场</category>
+      <category>资源流动</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Sun, 26 Jul 2026 02:55:06 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-econ-002</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/economy-market/econ-002.mp3" length="1531290" type="audio/mpeg" />
+    </item>
     <item>
       <title>【认知与长期积累】为什么会有口音？语言也是肌肉记忆</title>
       <description>会说一门语言，不等于能随时切换到母语者的发音方式。Stephen 用一个直观的数字类比，解释长期形成的口腔肌肉习惯为什么会把不同语言的相近音拉向同一种发音。
