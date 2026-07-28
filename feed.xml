@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Sun, 26 Jul 2026 02:55:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 28 Jul 2026 02:58:24 +0000</lastBuildDate>
+    <item>
+      <title>【公开表达与内容创作】为什么AI内容显得假？它没有从人身上长出来</title>
+      <description>为什么很多 AI 内容一眼就让人觉得假？Stephen 的判断是：问题不只在画面或嘴型，而在于表达没有从一个具体的人、经验和观点中生长出来。
+
+主线：公开表达与内容创作
+标签：内容创作、公开表达、信任
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>为什么很多 AI 内容一眼就让人觉得假？Stephen 的判断是：问题不只在画面或嘴型，而在于表达没有从一个具体的人、经验和观点中生长出来。
+
+主线：公开表达与内容创作
+标签：内容创作、公开表达、信任
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:09</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/idea-005.jpg" />
+      <category>公开表达与内容创作</category>
+      <category>内容创作</category>
+      <category>公开表达</category>
+      <category>信任</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 28 Jul 2026 02:58:24 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-idea-005</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/public-expression/idea-005.mp3" length="1559041" type="audio/mpeg" />
+    </item>
     <item>
       <title>【经济与市场观察】市场为什么难预测：新闻像不断踢来的外力</title>
       <description>Stephen 从“每天的新闻都是短期外力”切入，用足球和动力学类比解释：市场会持续受到新事件影响，原本的路径与模型也会随之改变。
