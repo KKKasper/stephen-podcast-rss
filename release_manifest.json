@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-07-28T02:58:24.182937+00:00",
+  "generated_at": "2026-07-29T03:09:01.830454+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "IDEA-005",
-      "title": "为什么AI内容显得假？它没有从人身上长出来",
-      "series": "公开表达与内容创作",
-      "duration": "00:01:09",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/public-expression/idea-005.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-005.jpg",
-      "guid": "stephen-main-idea-005"
+      "episode_id": "IDEA-006",
+      "title": "每个选择都在下注：先检查你相信的前提",
+      "series": "认知与长期积累",
+      "duration": "00:01:33",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-006.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-006.jpg",
+      "guid": "stephen-main-idea-006"
     }
   ],
   "series": {
-    "IDEA-005": {
-      "name": "公开表达与内容创作",
-      "slug": "public-expression"
+    "IDEA-006": {
+      "name": "认知与长期积累",
+      "slug": "cognition-longterm"
     }
   }
 }
