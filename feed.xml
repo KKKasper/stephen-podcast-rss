@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Sun, 02 Aug 2026 03:02:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 06 Aug 2026 03:14:42 +0000</lastBuildDate>
+    <item>
+      <title>【AI 与工作流】别急着放大，先把系统跑通</title>
+      <description>为什么很多事情一开始铺得越广，最后越容易什么都做不好？Stephen 用自己经历过的标准化流程说明：先把一个闭环跑通，让系统承接重复步骤，再把计划写成能照着执行的动作，扩张才有意义。
+
+主线：AI 与工作流
+标签：AI、工作流、真实产出
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>为什么很多事情一开始铺得越广，最后越容易什么都做不好？Stephen 用自己经历过的标准化流程说明：先把一个闭环跑通，让系统承接重复步骤，再把计划写成能照着执行的动作，扩张才有意义。
+
+主线：AI 与工作流
+标签：AI、工作流、真实产出
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/sys-002.jpg" />
+      <category>AI 与工作流</category>
+      <category>AI</category>
+      <category>工作流</category>
+      <category>真实产出</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Thu, 06 Aug 2026 03:14:42 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-sys-002</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-workflow/sys-002.mp3" length="1678055" type="audio/mpeg" />
+    </item>
     <item>
       <title>【认知与长期积累】风水也许不是玄学，而是观察尺度不同</title>
       <description>为什么角落更容易积灰，长期处在某种环境里又为什么会改变人的感受？Stephen 从家中一个不起眼的角落出发，讨论空气流动、概率累积和观察尺度。
