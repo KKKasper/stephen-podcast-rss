@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-08-06T03:14:42.155095+00:00",
+  "generated_at": "2026-08-07T03:32:59.533862+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "SYS-002",
-      "title": "别急着放大，先把系统跑通",
-      "series": "AI 与工作流",
-      "duration": "00:01:13",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/ai-workflow/sys-002.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/sys-002.jpg",
-      "guid": "stephen-main-sys-002"
+      "episode_id": "IDEA-011",
+      "title": "为什么聪明人也逃不过周期",
+      "series": "认知与长期积累",
+      "duration": "00:01:10",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-011.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-011.jpg",
+      "guid": "stephen-main-idea-011"
     }
   ],
   "series": {
-    "SYS-002": {
-      "name": "AI 与工作流",
-      "slug": "ai-workflow"
+    "IDEA-011": {
+      "name": "认知与长期积累",
+      "slug": "cognition-longterm"
     }
   }
 }

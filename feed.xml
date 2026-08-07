@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Thu, 06 Aug 2026 03:14:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 07 Aug 2026 03:32:59 +0000</lastBuildDate>
+    <item>
+      <title>【认知与长期积累】为什么聪明人也逃不过周期</title>
+      <description>Stephen 从王朝、国家工程和企业管理谈一个反直觉判断：困在周期里的人并不蠢；在第一视角中，每一步可能都合理，但当全局因素已经同向倾斜，个体正确并不足以扭转趋势。
+
+主线：认知与长期积累
+标签：认知、长期主义、判断
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>Stephen 从王朝、国家工程和企业管理谈一个反直觉判断：困在周期里的人并不蠢；在第一视角中，每一步可能都合理，但当全局因素已经同向倾斜，个体正确并不足以扭转趋势。
+
+主线：认知与长期积累
+标签：认知、长期主义、判断
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:10</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/idea-011.jpg" />
+      <category>认知与长期积累</category>
+      <category>认知</category>
+      <category>长期主义</category>
+      <category>判断</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Fri, 07 Aug 2026 03:32:59 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-idea-011</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-011.mp3" length="1617642" type="audio/mpeg" />
+    </item>
     <item>
       <title>【AI 与工作流】别急着放大，先把系统跑通</title>
       <description>为什么很多事情一开始铺得越广，最后越容易什么都做不好？Stephen 用自己经历过的标准化流程说明：先把一个闭环跑通，让系统承接重复步骤，再把计划写成能照着执行的动作，扩张才有意义。
