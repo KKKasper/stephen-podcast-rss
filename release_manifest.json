@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-08-08T03:13:14.791363+00:00",
+  "generated_at": "2026-08-11T03:52:07.767979+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "IDEA-012",
-      "title": "Integrity 不只是诚信，而是三者一致",
-      "series": "认知与长期积累",
-      "duration": "00:01:01",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-012.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-012.jpg",
-      "guid": "stephen-main-idea-012"
+      "episode_id": "OPS-012",
+      "title": "真正的效率，是先把架构设计对",
+      "series": "商业与组织判断",
+      "duration": "00:01:08",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-012.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/ops-012.jpg",
+      "guid": "stephen-main-ops-012"
     }
   ],
   "series": {
-    "IDEA-012": {
-      "name": "认知与长期积累",
-      "slug": "cognition-longterm"
+    "OPS-012": {
+      "name": "商业与组织判断",
+      "slug": "business-organization"
     }
   }
 }

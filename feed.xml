@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Sat, 08 Aug 2026 03:13:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 11 Aug 2026 03:52:07 +0000</lastBuildDate>
+    <item>
+      <title>【商业与组织判断】真正的效率，是先把架构设计对</title>
+      <description>真正的效率，为什么不能只看每个环节跑得有多快？Stephen 的判断是：局部动作再快，也弥补不了架构错误；更可持续的做法，是先把底层逻辑设计对，再让执行稳定发生。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>真正的效率，为什么不能只看每个环节跑得有多快？Stephen 的判断是：局部动作再快，也弥补不了架构错误；更可持续的做法，是先把底层逻辑设计对，再让执行稳定发生。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:08</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/ops-012.jpg" />
+      <category>商业与组织判断</category>
+      <category>商业</category>
+      <category>组织</category>
+      <category>指标</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Tue, 11 Aug 2026 03:52:07 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-ops-012</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-012.mp3" length="1540270" type="audio/mpeg" />
+    </item>
     <item>
       <title>【认知与长期积累】Integrity 不只是诚信，而是三者一致</title>
       <description>Stephen 从英文词源拆解一个常被简化的词：Integrity 不只是 honest 或中文语境里的“诚信”，它更接近人格的完整性——相信什么、说什么、做什么，三者彼此一致。
