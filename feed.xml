@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Tue, 11 Aug 2026 03:52:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 14 Aug 2026 03:42:18 +0000</lastBuildDate>
+    <item>
+      <title>【商业与组织判断】很多忙碌，只是在逃避最重要的事</title>
+      <description>任务做得越多，就一定越有效率吗？Stephen 的判断是：很多碎片化忙碌只是降低了焦虑，却没有推动真正的进展。真正困难的工作，是先判断当前最重要的事，再把有限精力集中上去。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>任务做得越多，就一定越有效率吗？Stephen 的判断是：很多碎片化忙碌只是降低了焦虑，却没有推动真正的进展。真正困难的工作，是先判断当前最重要的事，再把有限精力集中上去。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:03</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/ops-013.jpg" />
+      <category>商业与组织判断</category>
+      <category>商业</category>
+      <category>组织</category>
+      <category>指标</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Fri, 14 Aug 2026 03:42:18 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-ops-013</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-013.mp3" length="1377284" type="audio/mpeg" />
+    </item>
     <item>
       <title>【商业与组织判断】真正的效率，是先把架构设计对</title>
       <description>真正的效率，为什么不能只看每个环节跑得有多快？Stephen 的判断是：局部动作再快，也弥补不了架构错误；更可持续的做法，是先把底层逻辑设计对，再让执行稳定发生。
