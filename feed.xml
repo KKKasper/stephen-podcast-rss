@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Fri, 14 Aug 2026 03:42:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 19 Aug 2026 02:51:20 +0000</lastBuildDate>
+    <item>
+      <title>【商业与组织判断】把工作变成系统：效率从架构设计开始</title>
+      <description>Stephen 从架构比局部速度更重要谈起，分析规则执行为什么会挤压独立思考，再用实验流程、优先级和规模复杂性说明：真正可持续的效率，来自清晰主轴和可复用路径，而不是局部动作的堆积。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>Stephen 从架构比局部速度更重要谈起，分析规则执行为什么会挤压独立思考，再用实验流程、优先级和规模复杂性说明：真正可持续的效率，来自清晰主轴和可复用路径，而不是局部动作的堆积。
+
+主线：商业与组织判断
+标签：商业、组织、指标
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:05:08</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/ops-030.jpg" />
+      <category>商业与组织判断</category>
+      <category>商业</category>
+      <category>组织</category>
+      <category>指标</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Wed, 19 Aug 2026 02:51:20 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-ops-030</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-030.mp3" length="5178021" type="audio/mpeg" />
+    </item>
     <item>
       <title>【商业与组织判断】很多忙碌，只是在逃避最重要的事</title>
       <description>任务做得越多，就一定越有效率吗？Stephen 的判断是：很多碎片化忙碌只是降低了焦虑，却没有推动真正的进展。真正困难的工作，是先判断当前最重要的事，再把有限精力集中上去。

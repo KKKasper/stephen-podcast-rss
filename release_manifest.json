@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-08-14T03:42:18.063442+00:00",
+  "generated_at": "2026-08-19T02:51:20.900454+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "OPS-013",
-      "title": "很多忙碌，只是在逃避最重要的事",
+      "episode_id": "OPS-030",
+      "title": "把工作变成系统：效率从架构设计开始",
       "series": "商业与组织判断",
-      "duration": "00:01:03",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-013.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/ops-013.jpg",
-      "guid": "stephen-main-ops-013"
+      "duration": "00:05:08",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-030.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/ops-030.jpg",
+      "guid": "stephen-main-ops-030"
     }
   ],
   "series": {
-    "OPS-013": {
+    "OPS-030": {
       "name": "商业与组织判断",
       "slug": "business-organization"
     }
