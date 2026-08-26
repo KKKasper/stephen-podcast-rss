@@ -16,7 +16,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
-    <lastBuildDate>Wed, 19 Aug 2026 02:51:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 26 Aug 2026 06:43:46 +0000</lastBuildDate>
+    <item>
+      <title>【认知与长期积累】别急着背：理解要先变成自己的系统</title>
+      <description>Stephen 从《三国演义》和《道德经》的高度压缩表达谈起，讨论语言与概念的边界，并回到自己的学习判断：背诵不是终点，真正的理解要进入自己的认知系统。
+
+主线：认知与长期积累
+标签：认知、长期主义、判断
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</description>
+      <itunes:summary>Stephen 从《三国演义》和《道德经》的高度压缩表达谈起，讨论语言与概念的边界，并回到自己的学习判断：背诵不是终点，真正的理解要进入自己的认知系统。
+
+主线：认知与长期积累
+标签：认知、长期主义、判断
+
+本集为个人观点与经历复盘，不构成教育、法律、医疗、投资或其他专业建议。</itunes:summary>
+      <itunes:author>Stephen 刘亮</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:05:31</itunes:duration>
+      <itunes:image href="https://kkkasper.github.io/stephen-podcast-rss/covers/idea-023.jpg" />
+      <category>认知与长期积累</category>
+      <category>认知</category>
+      <category>长期主义</category>
+      <category>判断</category>
+      <category>Stephen 刘亮</category>
+      <pubDate>Wed, 26 Aug 2026 06:43:46 +0000</pubDate>
+      <guid isPermaLink="false">stephen-main-idea-023</guid>
+      <enclosure url="https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-023.mp3" length="5613817" type="audio/mpeg" />
+    </item>
     <item>
       <title>【商业与组织判断】把工作变成系统：效率从架构设计开始</title>
       <description>Stephen 从架构比局部速度更重要谈起，分析规则执行为什么会挤压独立思考，再用实验流程、优先级和规模复杂性说明：真正可持续的效率，来自清晰主轴和可复用路径，而不是局部动作的堆积。

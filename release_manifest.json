@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-08-19T02:51:20.900454+00:00",
+  "generated_at": "2026-08-26T06:43:46.705988+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "OPS-030",
-      "title": "把工作变成系统：效率从架构设计开始",
-      "series": "商业与组织判断",
-      "duration": "00:05:08",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/business-organization/ops-030.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/ops-030.jpg",
-      "guid": "stephen-main-ops-030"
+      "episode_id": "IDEA-023",
+      "title": "别急着背：理解要先变成自己的系统",
+      "series": "认知与长期积累",
+      "duration": "00:05:31",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-023.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-023.jpg",
+      "guid": "stephen-main-idea-023"
     }
   ],
   "series": {
-    "OPS-030": {
-      "name": "商业与组织判断",
-      "slug": "business-organization"
+    "IDEA-023": {
+      "name": "认知与长期积累",
+      "slug": "cognition-longterm"
     }
   }
 }
