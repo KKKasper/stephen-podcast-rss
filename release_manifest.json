@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-08-26T06:43:46.705988+00:00",
+  "generated_at": "2026-08-31T16:08:16.608167+00:00",
   "feed": "https://kkkasper.github.io/stephen-podcast-rss/feed.xml",
   "new_or_updated": [
     {
-      "episode_id": "IDEA-023",
-      "title": "别急着背：理解要先变成自己的系统",
+      "episode_id": "IDEA-024",
+      "title": "别让情绪替你决定：在起伏里保住自己的内核",
       "series": "认知与长期积累",
-      "duration": "00:05:31",
-      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-023.mp3",
-      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-023.jpg",
-      "guid": "stephen-main-idea-023"
+      "duration": "00:05:12",
+      "audio": "https://kkkasper.github.io/stephen-podcast-rss/episodes/cognition-longterm/idea-024.mp3",
+      "cover": "https://kkkasper.github.io/stephen-podcast-rss/covers/idea-024.jpg",
+      "guid": "stephen-main-idea-024"
     }
   ],
   "series": {
-    "IDEA-023": {
+    "IDEA-024": {
       "name": "认知与长期积累",
       "slug": "cognition-longterm"
     }
